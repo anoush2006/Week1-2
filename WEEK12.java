@@ -1,14 +1,10 @@
 public class WEEK12 {
   public static void main(String[] args) {
-        // Define the distance in kilometers
-        double kilometers = 10.8;
-
-        double conversionFactor = 1.6; // As per the hint
-
-        // Calculate the distance in miles
-        double miles = kilometers / conversionFactor;
-
-         System.out.println("The distance " + kilometers + " km in miles is " + miles);
-    }
+int totalPens = 14;
+int totalStudents = 3;
+int pensPerStudent = totalPens / totalStudents;
+int remainingPens = totalPens % totalStudents;
+System.out.println("The Pen Per Student is " + pensPerStudent + " and the remaining pens are " + remainingPens);
+}
 }
 
