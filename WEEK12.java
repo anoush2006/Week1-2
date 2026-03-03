@@ -2,20 +2,24 @@ import java.util.Scanner;
 
 public class WEEK12 {
     public static void main(String[] args) {
-        // Create a Scanner object for user input
-        Scanner input = new Scanner(System.in);
+        // Create a Scanner object to read input from the console
+        Scanner scanner = new Scanner(System.in);
 
-        // Read the perimeter from the user
-        System.out.print("Enter the perimeter of the square: ");
-        double perimeter = input.nextDouble();
+        // Prompt the user for input
+        System.out.print("Enter temperature in Celsius: ");
 
-        // Calculate the side length
-        double side = perimeter / 4.0;
-
-        // Display the output in the required format
-        System.out.println("The length of the side of the square is " + side);
+        // Read the Celsius temperature as a double
+        double celsius = scanner.nextDouble();
 
         // Close the scanner
-        input.close();
+        scanner.close();
+
+        // Apply the conversion formula: (celsius * 9/5) + 32
+        // We use 9.0/5 to ensure floating-point division
+        double fahrenheit = (celsius * 9.0/5.0) + 32;
+
+        // Print the result with the specified output format
+        System.out.printf("%.2f celsius is %.2f fahrenheit\n", celsius, fahrenheit);
     }
 }
+
